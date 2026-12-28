@@ -35,3 +35,4 @@ Sistemas de Pensamento
 ├─ Cultura
 │    eg: The Seventh Seal, Movimento Beatnick, Bob Dylan, pornografia.
 └─ Analistas Políticos
+     eg: Peter Zeihan

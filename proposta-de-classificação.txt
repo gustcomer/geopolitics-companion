@@ -22,8 +22,8 @@ Meios de Poder
 │    eg: zinco
 ├─ Infraestrutura
 │    eg: datacenters
-└─ Unidades Militares
-     eg: poderio naval britânico.
+└─ Militarismo
+     eg: poderio naval britânico, F-35, invasão de cuba em 2026.
 
 Sistemas de Pensamento
 ├─ Religiões

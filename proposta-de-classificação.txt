@@ -12,7 +12,7 @@ Unidades Geográficas
 │    eg: Xi Jiping, Beijing, Economia atual, Histórico, Geografia.
 ├─ Estados Unidos
 ├─ Mundo
-│    eg: ONU.
+│    eg: ONU, guerra mundial, guerra franco-prussiana.
 └─ América Latina
 
 Meios de Poder
@@ -23,6 +23,7 @@ Meios de Poder
 ├─ Infraestrutura
 │   eg: datacenters
 └─ Unidades Militares
+    eg: poderio naval britânico.
 
 Sistemas de Pensamento
 ├─ Religiões

@@ -32,5 +32,6 @@ Sistemas de Pensamento
 ├─ Ideologias
 ├─ Doutrinas
 │    eg: Direito Internacional.
-└─ Cultura
-     eg: The Seventh Seal, Movimento Beatnick, Bob Dylan, pornografia.
+├─ Cultura
+│    eg: The Seventh Seal, Movimento Beatnick, Bob Dylan, pornografia.
+└─ Analistas Políticos

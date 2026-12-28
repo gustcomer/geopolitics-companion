@@ -1,4 +1,5 @@
 → proposta de organização de unidades de conhecimento de geopolítica
+→ organizar cada unidade de conhecimento até o ponto que vire uma situação de conversa interessante
 
 Elementos Geopolíticos
 ├─ Unidades Geográficas

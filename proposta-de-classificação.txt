@@ -3,7 +3,7 @@
 Elementos Geopolíticos
 ├─ Unidades Geográficas
 ├─ Meios de Poder
-├─ Sistemas de Pensamento
+└─ Sistemas de Pensamento
 
 Unidades Geográficas
 ├─ Brasil

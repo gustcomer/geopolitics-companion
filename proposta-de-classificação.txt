@@ -7,7 +7,7 @@ Elementos Geopolíticos
 
 Unidades Geográficas
 ├─ Brasil
-│   eg: protestos no brasil em 2014.
+│    eg: protestos no brasil em 2014.
 ├─ China
 │    eg: Xi Jiping, Beijing, Economia atual, Histórico, Geografia.
 ├─ Estados Unidos
@@ -17,20 +17,20 @@ Unidades Geográficas
 
 Meios de Poder
 ├─ Tecnologias
-│   eg: litografia de chips, inteligência artificial.
+│    eg: litografia de chips, inteligência artificial.
 ├─ Recursos
-│   eg: zinco
+│    eg: zinco
 ├─ Infraestrutura
-│   eg: datacenters
+│    eg: datacenters
 └─ Unidades Militares
-    eg: poderio naval britânico.
+     eg: poderio naval britânico.
 
 Sistemas de Pensamento
 ├─ Religiões
-│   eg: Scientologia.
+│    eg: Scientologia.
 ├─ Filosofias
 ├─ Ideologias
 ├─ Doutrinas
-│   eg: Direito Internacional.
+│    eg: Direito Internacional.
 └─ Cultura
-    eg: The Seventh Seal, Movimento Beatnick, Bob Dylan, pornografia.
+     eg: The Seventh Seal, Movimento Beatnick, Bob Dylan, pornografia.

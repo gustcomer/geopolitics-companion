@@ -19,7 +19,7 @@ Meios de Poder
 ├─ Tecnologias
 │    eg: litografia de chips, inteligência artificial.
 ├─ Recursos
-│    eg: zinco
+│    eg: zinco, petróleo, lítio.
 ├─ Infraestrutura
 │    eg: datacenters
 └─ Militarismo
@@ -31,8 +31,8 @@ Sistemas de Pensamento
 ├─ Filosofias
 ├─ Ideologias
 ├─ Doutrinas
-│    eg: Direito Internacional.
+│    eg: Direito Internacional, comércio internacional.
 ├─ Cultura
-│    eg: The Seventh Seal, Movimento Beatnick, Bob Dylan, pornografia.
+│    eg: The Seventh Seal, Movimento Beatnick, Bob Dylan, pornografia, Stanley Kubrick.
 └─ Analistas Políticos
      eg: Peter Zeihan
